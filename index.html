@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAPI - Recycle and Pay Indonesia</title>
+
+    <!-- Ikon (opsional, untuk <i class="bi ...">) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <!-- CSS eksternal -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="gambar/image.png" type="image/png">
+  </head>
+
+  <body>
+    <!-- NICO: NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand"><img src="gambar/image.png"</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">Tentang</a>
+          <a href="#cara-kerja">Cara Kerja</a>
+          <a href="#fitur">Keunggulan</a>
+          <a href="#jenis-sampah">Jenis Sampah</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#partner">Partner</a>
+        </nav>
+        <button class="hamburger" aria-label="Toggle menu"
+                onclick="document.getElementById('navLinks').classList.toggle('show')">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- FADIYAH: HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-wrap">
+        <div class="hero-text">
+          <span class="badge"><i class="bi bi-recycle"></i> Recycle & Pay</span>
+          <h1>Ubah Sampah Terpilah Jadi <span style="color:var(--rapi-primary)">Saldo Digital</span></h1>
+          <p class="lead">RAPI membantu kamu menukar plastik, kertas, kardus, logam, dan kaca menjadi saldo untuk top up e-wallet, transfer bank, atau voucher. Mudah, transparan, dan berkelanjutan.</p>
+        </div>
+        <div class="mockup" aria-label="Mockup dashboard RAPI">
+          <span class="label">Preview</span>
+          <img src="img/tentang/mockup.png" alt="Mockup dashboard dan aplikasi RAPI di laptop/HP" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SHAFIRA: TENTANG RAPI -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="text">
+            <div class="title"><h1>Apa itu RAPI?</h1></div>
+            <div class="paragraph">
+              <p>RAPI (Recycle and Pay Indonesia) adalah platform digital yang membantu masyarakat menukar sampah terpilah jadi saldo digital yang bisa dipakai untuk berbagai kebutuhan. Lewat RAPI, siapa pun bisa menyetorkan sampah yang sudah dipilah, lalu sistem akan menimbang dan mengonversinya sesuai harga pasar daur ulang. Nilai yang didapat masuk ke akun pengguna dalam bentuk saldo digital, yang bisa digunakan untuk top up e-wallet, transfer ke rekening bank, atau ditukar dengan voucher.</p>
+              <p>RAPI hadir untuk ngajak masyarakat mulai peduli dan aktif dalam pengelolaan sampah. Dengan cara ini, setiap sampah bisa punya nilai, lingkungan jadi lebih bersih, dan masyarakat ikut berperan dalam membangun ekonomi sirkular yang lebih berkelanjutan.</p>
+            </div>
+          </div>
+          <div class="image">
+            <img src="img/tentang/RAPI.jpeg" alt="Ilustrasi pengelolaan sampah digital" width="400"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- FADIYAH: CARA KERJA -->
+    <section class="cara-kerja" id="cara-kerja">
+      <div class="container">
+        <h2>Cara Kerja RAPI</h2>
+        <p>Mudah 3 langkah untuk mulai daur ulang & dapatkan saldo digital:</p>
+        <div class="steps-grid">
+          <div class="step">
+            <h3>1. Daftar Akun</h3> 
+            <p>Buat akun gratis di website RAPI dengan email dan nomor HP.</p>
+          </div>
+          <div class="step">
+            <h3>2. Buat Pesanan</h3>
+            <p>Pilih jenis sampah, tentukan berat perkiraan, dan jadwalkan penjemputan atau Pengantaran.</p>
+          </div>
+          <div class="step">
+            <h3>3. Jemput/Antar & Terima saldo</h3>
+            <p>Tim RAPI datang ke lokasi atau pengguna dapat langsung datang kelokasi, dan konfirmasi nilai konversi menjadi saldo elektronik.</p>
+          </div>
+        </section>
+
+        <!-- CIKO: FITUR UTAMA -->
+    <section id="fitur">
+      <div class="container">
+        <h2>Keunggulan dari RAPI</h2>
+        <p>Nikmati proses daur ulang yang lebih mudah, transparan, dan bernilai.</p>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3><i class="bi bi-truck"></i> Pickup dari Rumah</h3>
+            <p>Jadwalkan penjemputan ke alamatmu atau antar ke mitra Bank Sampah.</p>
+          </div>
+          <div class="feature">
+            <h3><i class="bi bi-cash-coin"></i> Harga Transparan</h3>
+            <p>Konversi mengikuti referensi pasar daur ulang, tampil rinci per kategori.</p>
+          </div>
+          <div class="feature">
+            <h3><i class="bi bi-wallet2"></i> Saldo Digital</h3>
+            <p>Tarik ke e-wallet, rekening bank, atau tukar voucher partner.</p>
+          </div>
+          <div class="feature">
+            <h3><i class="bi bi-geo"></i> Lacak Pesanan</h3>
+            <p>Notifikasi status & tracking penjemputan secara real-time.</p>
+          </div>
+          <div class="feature">
+            <h3><i class="bi bi-building"></i> Jaringan Mitra</h3>
+            <p>Terhubung ke bank sampah & pelapak tepercaya di kotamu.</p>
+          </div>
+          <div class="feature">
+            <h3><i class="bi bi-journal-text"></i> Edukasi & Tips</h3>
+            <p>Belajar memilah yang benar agar nilai konversi makin optimal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIKO: JENIS SAMPAH (5) -->
+    <section id="jenis-sampah">
+      <div class="container">
+        <h2>Jenis Sampah yang Diterima</h2>
+        <p>Pilih kategori yang sesuai saat membuat pesanan agar konversi tepat.</p>
+        <div class="waste-grid">
+          <div class="waste"><i class="bi bi-bag"></i><h3>Plastik</h3><p>Botol PET, gelas, kemasan HDPE/PP.</p></div>
+          <div class="waste"><i class="bi bi-file-earmark-text"></i><h3>Kertas</h3><p>HVS, buku, majalah (kering & bersih).</p></div>
+          <div class="waste"><i class="bi bi-box"></i><h3>Kardus</h3><p>Karton tebal, dus belanja, box kemasan.</p></div>
+          <div class="waste"><i class="bi bi-nut"></i><h3>Logam</h3><p>Aluminium, besi tipis, kaleng minum.</p></div>
+          <div class="waste"><i class="bi bi-cup"></i><h3>Kaca</h3><p>Botol kaca, jar, pecahan terpilah.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NADIRA: TESTIMONI -->
+    <section id="testimoni" class="testimoni-intro">
+      <div class="container">
+        <h1>Testimoni</h1>
+        <p>Mari kita lihat apa kata pengguna RAPI</p>
+      </div>
+    </section>
+
+    <section class="scroller" aria-label="Slider testimoni">
+      <article class="card">
+        <img src="gambar/aria.png" alt="Aria Aurelia" />
+        <h3>Aria Aurelia</h3>
+        <p class="stars">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </p>
+        <p>"Website ini sangat membantu saya dalam mengurangi limbah dari dapur restoran. Saldo yang didapat juga lumayan."</p>
+      </article>
+
+      <article class="card">
+        <img src="gambar/fahmi.png" alt="Fahmi Hitose" />
+        <h3>Fahmi Hitose</h3>
+        <p class="stars">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </p>
+        <p>"Sangat membantu mengelola limbah organik rumah tangga. Saya jadi lebih bertanggung jawab pada lingkungan."</p>
+      </article>
+
+      <article class="card">
+        <img src="gambar/wang.png" alt="Wang Zhan" />
+        <h3>Wang Zhan</h3>
+        <p class="stars">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </p>
+        <p>"Fitur lengkap dan sesuai kebutuhan. Saya rekomendasikan ke teman-teman."</p>
+      </article>
+
+      <article class="card">
+        <img src="gambar/ran.png" alt="Ran Ageha" />
+        <h3>Ran Ageha</h3>
+        <p class="stars">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </p>
+        <p>"Layanannya memuaskan. Produktivitas harian meningkat dan ada tambahan penghasilan untuk ibu rumah tangga."</p>
+      </article>
+
+      <article class="card">
+        <img src="gambar/lia yu.png" alt="Lia Yuliana" />
+        <h3>Lia Yuliana</h3>
+        <p class="stars">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </p>
+        <p>"Setelah pakai RAPI, rumah lebih rapi. Edukasinya membantu saya memilah sesuai jenis."</p>
+      </article>
+    </section>
+
+    <section id="partner" class="partner">
+      <div class="container">
+        <h2>Kerja Sama</h2>
+        <p>RAPI bekerja sama dengan</p>
+        <div class="partner-grid">
+          <img src="gambar/mandiri.png" alt="Logo Bank Mandiri" width="200">
+          <img src="gambar/bni.png" alt="Logo BNI" width="150">
+          <img src="gambar/bsi.png" alt="Logo BSI" width="200">
+          <img src="gambar/bca.png" alt="Logo BCA" width="200">
+          <img src="gambar/gojek.png" alt="Logo Gojek" width="200">
+          <img src="gambar/indomaret.png" alt="Logo Indomaret" width="180">
+          <img src="gambar/alfa.png" alt="Logo Alfamart" width="180">
+        </div>
+      </div>
+    </section>
+
+    <!-- FADIYAH: CTA AKHIR -->
+    <section class="cta-akhir" id="daftar">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Siap Mulai Daur Ulang & Dapatkan Saldo Digital?</h2>
+          <p>Gabung sekarang, jadwalkan penjemputan pertama, dan lihat nilai sampahmu bertambah!</p>
+          <div class="cta-row" style="justify-content:center">
+            <a href="https://chat.whatsapp.com/LM00zvl10GdHQguHURYHfX" class="btn btn-primary"><i class="bi bi-person-plus"></i> Daftar Gratis Sekarang</a>
+            <a href="#about" class="btn btn-secondary"><i class="bi bi-play-circle"></i> Pelajari Dulu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- NICO: FOOTER -->
+<footer class="footer" id="footer">
+  <div class="container footer-top">
+    <!-- Kolom Kiri -->
+    <div>
+      <h3 class="brand"><i class="bi bi-recycle"></i> RAPI</h3>
+      <p>
+        Recycle and Pay Indonesia — ubah sampah terpilah jadi saldo digital untuk berbagai kebutuhan.
+        Mudah, transparan, berkelanjutan.
+      </p>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      </div>
+    </div>
+
+    <!-- Kolom Kanan -->
+    <div>
+      <h3>Kontak</h3>
+      <p><i class="bi bi-geo-alt"></i> Palangka Raya, Kalimantan Tengah</p>
+      <p><i class="bi bi-envelope"></i> support@rapi.id</p>
+      <p><i class="bi bi-telephone"></i> (+62) 812-0000-0000</p>
+    </div>
+  </div>
+
+  <!-- Bagian Bawah Footer -->
+  <div class="footer-bottom">
+    <small>© 2025 RAPI — Recycle and Pay Indonesia. All rights reserved.</small>
+  </div>
+</footer>
+
+    <script>
+      // NICO: Active link + auto close mobile menu
+      document.querySelectorAll('#navLinks a').forEach(a=>{
+        a.addEventListener('click',()=>{
+          document.getElementById('navLinks').classList.remove('show');
+          document.querySelectorAll('#navLinks a').forEach(l=>l.classList.remove('active'));
+          a.classList.add('active');
+        });
+      });
+    </script>
+  </body>
+</html>

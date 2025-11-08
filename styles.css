@@ -1,0 +1,132 @@
+:root{
+  --rapi-primary:#1f8a70;
+  --rapi-secondary:#15594b;
+  --rapi-accent:#ffd166;
+  --rapi-ink:#0f172a;
+  --rapi-muted:#475569;
+  --rapi-bg:#f7faf9;
+}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:var(--rapi-ink); background:var(--rapi-bg)}
+.container{max-width:1140px; margin-inline:auto; padding:20px}
+img{max-width:100%; height:auto; display:block}
+h1,h2,h3{margin:0 0 10px}
+p{margin:0 0 12px; color:var(--rapi-muted)}
+hr{border:0; border-top:1px solid #00000020; margin:24px 0}
+section{scroll-margin-top:90px}
+
+/* Buttons */
+.btn{display:inline-block; padding:12px 18px; border-radius:10px; text-decoration:none; font-weight:600; border:2px solid transparent}
+.btn-primary{background:var(--rapi-primary); color:white}
+.btn-primary:hover{filter:brightness(0.95)}
+.btn-secondary{background:white; color:var(--rapi-primary); border-color:var(--rapi-primary)}
+.btn-secondary:hover{background:#f2fffc}
+
+/* NICO: NAVBAR */
+.navbar{position:sticky; top:0; z-index:50; background:#ffffffcc; backdrop-filter:saturate(140%) blur(8px); border-bottom:1px solid #e2e8f0}
+.nav-wrap{display:flex; align-items:center; justify-content:space-between}
+.brand{display:flex; align-items:center; gap:10px; font-weight:800; color:#e6fffb}
+.navbar .brand{color:var(--rapi-secondary)}
+.brand i{font-size:22px; color:var(--rapi-primary)}
+.nav-links{display:flex; gap:18px; align-items:center}
+.nav-links a{color:var(--rapi-ink); text-decoration:none; font-weight:600}
+.nav-links a.active{color:var(--rapi-primary)}
+.nav-cta{display:flex; gap:10px}
+.hamburger{display:none; background:transparent; border:0; font-size:26px}
+@media (max-width: 920px){
+  .hamburger{display:block}
+  .nav-links{display:none; position:absolute; left:0; right:0; top:60px; background:#fff; border-bottom:1px solid #e2e8f0; padding:12px 20px; flex-direction:column; gap:12px}
+  .nav-links.show{display:flex}
+  .nav-cta{display:none}
+}
+
+/* FADIYAH: HERO */
+.hero{padding:40px 0}
+.hero-wrap{display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:center}
+.hero-text{align-self:center}
+.badge{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:#eafff6; color:var(--rapi-secondary); font-weight:600; width:max-content; margin-bottom:8px}
+.hero h1{font-size:clamp(28px, 4.2vw, 44px); line-height:1.15}
+.hero p.lead{font-size:clamp(15px, 2.2vw, 18px)}
+.cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+.mockup{position:relative; background:white; border:1px solid #e2e8f0; border-radius:16px; padding:14px; box-shadow:0 12px 30px #00000010}
+.mockup .label{position:absolute; top:10px; left:10px; background:var(--rapi-ink); color:#fff; padding:4px 8px; border-radius:8px; font-size:12px}
+.hero-wrap > .mockup{justify-self:end; align-self:center; max-width:520px}
+
+/* CIKO: FITUR UTAMA */
+#fitur .feature-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:14px}
+.feature{background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:16px; transition:transform .2s ease, box-shadow .2s ease}
+.feature:hover{transform:translateY(-4px); box-shadow:0 10px 24px #0f172a14}
+.feature h3{display:flex; align-items:center; gap:10px}
+.feature i{color:var(--rapi-primary)}
+
+/* SHAFIRA: ABOUT & HOW IT WORKS */
+.about-content{display:grid; grid-template-columns:1fr 0.9fr; gap:24px; align-items:center}
+.steps{display:grid; gap:18px}
+.step{border:1px solid #e2e8f0; background:#fff; border-radius:14px; padding:14px}
+.cara-kerja img{border-radius:10px; border:1px solid #e2e8f0}
+
+/* CIKO: JENIS SAMPAH */
+#jenis-sampah .waste-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-top:14px}
+.waste{background:#ffffff; border:1px dashed #cbd5e1; border-radius:14px; padding:14px; text-align:center; transition:border-color .2s ease, transform .2s ease}
+.waste:hover{border-color:var(--rapi-primary); transform:translateY(-3px)}
+.waste i{font-size:28px; color:var(--rapi-secondary)}
+
+/* NADIRA: TESTIMONI */
+.scroller{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; gap:20px; padding:10px}
+.card{flex:0 0 auto; width:250px; border:1px solid #e2e8f0; border-radius:12px; text-align:center; scroll-snap-align:start; padding:12px; background:#fff}
+.card img{width:100px; border-radius:50%; margin:0 auto 8px}
+.stars{margin:6px 0}
+
+/* PARTNER */
+.partner-grid{display:flex; flex-wrap:wrap; justify-content:center; gap:50px; margin-top:20px}
+
+/* FADIYAH: CTA AKHIR */
+.cta-akhir{padding:36px 0}
+.cta-box{border:1px solid #e2e8f0; background:linear-gradient(180deg,#ffffff,#f8fffb); border-radius:16px; padding:22px; text-align:center; box-shadow:0 10px 28px #0f172a12}
+.cta-box h2{font-size:clamp(22px, 3.2vw, 32px)}
+.cta-box p{margin:8px 0 14px}
+
+/* NICO: FOOTER */
+.footer{background:#0b1f1b;color:#e6fffb}
+.footer a{color:#c7fff0;text-decoration:none}
+.footer-top{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:32px;
+  padding:40px 20px;
+  align-items:center; /* ✅ Biar kedua kolom sejajar tengah vertikal */
+  text-align:center;
+}
+.footer-col{display:flex;flex-direction:column;align-items:center;justify-content:center} /* ✅ Konten di tengah kolom */
+.footer .brand{color:#e6fffb;font-size:1.6rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px}
+.footer h3{font-size:1.3rem;font-weight:700;margin-bottom:8px;color:#e6fffb}
+.footer p{margin:6px 0;line-height:1.6}
+.footer small{color:#a7f3e7}
+.social{display:flex;justify-content:center;gap:12px;margin-top:10px}
+.footer-bottom{border-top:1px solid #0f3a31;padding:12px 20px;text-align:center;color:#a7f3e7;font-size:.9rem}
+
+/* Responsif */
+@media(max-width:768px){
+  .footer-top{grid-template-columns:1fr;text-align:center;align-items:center}
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 1024px){
+  #fitur .feature-grid{grid-template-columns:repeat(2,1fr)}
+  #jenis-sampah .waste-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width: 900px){
+  .hero-wrap, .about-content{grid-template-columns:1fr}
+  .hero-wrap > .mockup{justify-self:stretch}
+  .footer-top{grid-template-columns:1fr}
+}
+@media (max-width: 560px){
+  #fitur .feature-grid{grid-template-columns:1fr}
+  #jenis-sampah .waste-grid{grid-template-columns:repeat(2,1fr)}
+}
